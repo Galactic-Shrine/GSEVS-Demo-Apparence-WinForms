@@ -12,7 +12,7 @@ Repository: `GSEVS-Demo-Apparence-WinForms`
 
 Demonstrates the GSEVS appearance engine through its Windows Forms adapter.
 
-**Status:** Demonstration, not for production. Source has not been published.
+**Status:** Demonstration, not for production.
 
 **Project credit:** ⋞Galactic-Shrine⋟.
 

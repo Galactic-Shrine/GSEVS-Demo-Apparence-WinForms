@@ -12,7 +12,7 @@ Dépôt : `GSEVS-Demo-Apparence-WinForms`
 
 Présente le moteur d’apparence GSEVS via son adaptateur Windows Forms.
 
-**Statut :** Démonstration, non destinée à la production. Sources non publiées.
+**Statut :** Démonstration, non destinée à la production.
 
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
